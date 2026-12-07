@@ -1,7 +1,7 @@
 class Gc < Formula
   desc "A standalone CLI package to interface with the Genesys Cloud Platform API"
-  url "https://github.com/MyPureCloud/platform-client-sdk-cli/archive/177.0.0.tar.gz"
-  sha256 "f9f9f9322359115a0a5141387fe622024c9231de6af18b9786377fc7d6656382"
+  url "https://github.com/MyPureCloud/platform-client-sdk-cli/archive/178.0.0.tar.gz"
+  sha256 "71e436329d670ddeee40c217b9e4d6d73a3c3b205c1cc364edd05cf049264e27"
   license "MIT"
 
   depends_on "go" => :build
